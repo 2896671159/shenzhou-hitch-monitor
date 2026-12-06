@@ -12,9 +12,9 @@
     "return_city_id": null
   },
   "watch": {
-    "pickup_cities": [“深圳”],
-    "return_cities": [“东莞”],
-    "routes": [“深圳→*”],
+    "pickup_cities": ["深圳"],
+    "return_cities": ["东莞"],
+    "routes": ["深圳→*"],
     "models": [],
     "exclude_models": [],
     "max_price": 200,
